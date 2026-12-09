@@ -1,0 +1,3 @@
+I am from kolhapurCurrently residing in pune
+And learning about DS(Data Science)
+This is the new line added using append 
