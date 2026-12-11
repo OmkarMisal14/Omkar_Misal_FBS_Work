@@ -1,4 +1,5 @@
 def emp(**data):
+    print(type(data))
     for key, val in data.items():
         print(key, ":", val)
 
