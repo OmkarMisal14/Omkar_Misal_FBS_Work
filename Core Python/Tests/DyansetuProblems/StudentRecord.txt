@@ -1,0 +1,5 @@
+ID: 5	 Name: Sujata	 Marks: 41
+ID: 3	 Name: Suraj	 Marks: 50
+ID: 2	 Name: raj	 Marks: 58
+ID: 1	 Name: Viraj	 Marks: 83
+ID: 4	 Name: Gita	 Marks: 96
