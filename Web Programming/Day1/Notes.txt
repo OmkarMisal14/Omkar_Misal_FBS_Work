@@ -1,0 +1,34 @@
+DAy 1
+
+Emmet tool: Used for auto completion of HTML and CSS code 
+- It is an extension.
+Live server: 
+-It is an extension.
+-Used to preview live changes in html file.
+Tag: 
+-
+
+Head tag: Information about your data/metadata/document.
+
+title tag: It contains the title of a tab in browser.
+
+
+What is hypertext markup language???
+ONLINE GOOGLE:-
+• Hypertext: Text that can include links (<a>) connecting one page or section to another.
+• Markup: Tags wrapped in angle brackets (like <p> or <h1>) that annotate content so browsers know how to render it without showing the raw tags on screen.
+• Elements & attributes: Most elements pair an opening tag, content, and closing tag (e.g., <p>Hello</p>), while void/empty elements like <img> or <br> don't need a closing tag. Attributes inside opening tags add extra info (like src or href).
+
+Why HTML?
+Transfering marked text with some rules on higher speed over the internet is known as Hypertext Markup language(HTML).\
+
+HTTP (Hyper text transfer Protocol) or HTTPS(secure): Used to transfer HTML over the Internet
+
+
+Block Level Elements:
+-h1 to h2 tags are Block level elements.
+-They contain or occupie the width of the page(like the whole row/line).
+
+
+SEO:
+-It has more preference to h1 tag, even if you reduce its size using css

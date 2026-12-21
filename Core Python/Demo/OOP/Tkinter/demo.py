@@ -1,0 +1,30 @@
+import tkinter as t
+root = t.Tk()
+root.title("First GUI")
+root.geometry("600x400")
+# lb1 = t.Label(root, text="This First Application", bg = "yellow", fg="Red", font = ("Times New Roman",18))
+# lb1.pack()
+
+# t.Label(root, text="Top", bg = "yellow", fg="Red", font = ("Times New Roman",18)).pack(side="top")
+# t.Label(root, text="Bottom", bg = "yellow", fg="Blue", font = ("Times New Roman",18)).pack(side="bottom")
+# t.Label(root, text="Left", bg = "yellow", fg="Red", font = ("Times New Roman",18)).pack(side="left")
+# t.Label(root, text="Right", bg = "yellow", fg="Blue", font = ("Times New Roman",18)).pack(side="right")
+
+e = t.Entry(root, bg="yellow")
+l = t.Label(root, text ="Enter your name")
+l1 = t.Label(root, text ="")
+# l.grid(row = 1, column=1)
+# l1.grid(row=2, column=2)
+# e.grid(row = 1, column = 2)
+l.place(x = 40, y = 20)
+l1.place(x = 40, y = 40)
+e.place(x = 40, y = 60)
+
+def show():
+    data = e.get()
+    l1.config(text=f"Your name is {data}")
+    print(data)
+b = t.Button(root,text="Submit", command=show)
+# b.grid(row=2,column=1)
+b.place(x = 40, y = 80)
+root.mainloop()

@@ -1,0 +1,26 @@
+day 2
+
+    To write paragraph - <p></p>(p tag)
+
+    Block line element- Takes whole page width.
+    Inline element - Only takes the width according to content.
+
+    Text formatting tags(These are inline element): 
+    - To bold a text use - <b></b>
+    - To italic a text use - <i></i>
+
+
+    <br> = It is a line break tag(break the line, used in inline element),as well as  self closing tag
+    <hr> = It gives you thematic line(single horizontal line on screen). It is also a self closing tag.
+    <strong></strong> = It is strong tag. It is useful in SEO, it tell SEO that, text between this tag is important. In output, it looks same as b tag, But is main purpose it for SEO.
+    <em></em> = Same as i tag, just gives more important to the text.
+    <u></u> = Give underline to the text.
+    <mark></marks> = It highlights the text in yellow highligheter.
+    <small></small> = prints the text with smaller size.
+    <del></del> = The staight line appears on the text.
+    <ins></ins> = Same as u tag. stands for inserted text, prints underline below the text.
+    <sub></sub> and <sup></sup> = stands for Subscript and superscript.used to print numbers like 10^2.
+    <a href = "" target ="_blank"></a> = Every tag has attributes. Here we are using properties such as href, targetfff.
+
+
+    Task: Create a self Introduction page of yourself., add social media links and all
