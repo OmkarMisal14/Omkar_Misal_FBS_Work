@@ -46,8 +46,8 @@ import re
 #     print("INvalid ")
 
 # ! Email validation
-email = input("Enter mail: ")
-if re.match(r"^\w+@\w+\.\w+$", email):
-    print("Mail is valid")
-else: 
-    print("Mail not valid ")
+# email = input("Enter mail: ")
+# if re.match(r"^\w+@\w+\.\w+$", email):
+#     print("Mail is valid")
+# else: 
+#     print("Mail not valid ")

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* Internal CSS */
+        /* Selectors */
+        /* Element/Tag Selector */
+        /* find all the appearances for specific tag/element and apply given styling */
+        h2{
+            color: brown;
+        }
+        /* When element is inline the background color occupies the only width
+        require for content*/
+        b{
+            background-color: blueviolet;
+        }
+        /* ID Selector */
+        /* Apply the given styling to an element with this id */
+        #head4{
+            color: chartreuse;
+            /* When element is block level the background color occupies the full page width */
+            background-color: blueviolet;
+            font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            /* Fallback font: if your browser does not support a specific font then it tries to
+            apply next font */
+        }
+        /* Class Selector */
+        /* Apply the given styling to a specific group of different 
+        elements with the same class */
+        .readHeading{
+            color: red;
+        }
+    </style>
+</head>
+<body>
+    <!-- Every tag in HTML is an Object -->
+    <h1 style=" color: red;">We are learning CSS</h1>
+    <!-- Inline CSS -->
+    <h2>heading 1</h2>
+    <h2>heading 2</h2>
+    <!-- 2 ways to apply CSS to specific element
+     1. Inline CSS
+     2. Internal CSS using ID Selector(#) -->
+    <h2 style="color: rebeccapurple;">heading 3</h2>
+    <h2 id="head4">heading 4</h2>
+    <b>This is bold text</b>
+    <!-- Applying CSS to group of elements -->
+    <!-- Internal CSS using class selector -->
+    <h2 class="readHeading">red heading 5</h2>
+    <h2 class="readHeading">red heading 6</h2>
+    <h2 class="readHeading">red heading 7</h2>
+    <h2 class="readHeading">red heading 8</h2>
+    <h2>heading 9</h2>
+    <h2>heading 10</h2>
+    <p class="readHeading">This is Paragraph</p>
+</body>
+</html>
